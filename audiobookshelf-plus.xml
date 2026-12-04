@@ -1,8 +1,8 @@
 <?xml version="1.0"?>
 <Container version="2">
   <Name>Audiobookshelf-Plus</Name>
-  <Repository>donkevlar/audiobookshelf:latest</Repository>
-  <Registry>https://hub.docker.com/r/donkevlar/audiobookshelf</Registry>
+  <Repository>ghcr.io/donkevlar/audiobookshelf:latest</Repository>
+  <Registry>https://github.com/donkevlar/audiobookshelf/pkgs/container/audiobookshelf</Registry>
   <Network>bridge</Network>
   <MyIP/>
   <Shell>sh</Shell>
@@ -28,7 +28,7 @@
   <TemplateURL>https://raw.githubusercontent.com/donkevlar/Unraid-Docker-Templates/master/audiobookshelf-plus.xml</TemplateURL>
   <Changes>
 ### 2026-12-04
-- Initial Unraid template release for Audiobookshelf Plus (`donkevlar/audiobookshelf:latest`).
+- Initial Unraid template release for Audiobookshelf Plus (`ghcr.io/donkevlar/audiobookshelf:latest`).
 - Includes EPUB3 Read-Along, Custom Branding &amp; Themes, Home Customizer, Native Rich Discord/Webhook Notifications, and Audiobook Streaming optimizations.
   </Changes>
   <ExtraParams/>
