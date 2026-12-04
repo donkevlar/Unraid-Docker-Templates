@@ -1,0 +1,56 @@
+<?xml version="1.0"?>
+<Container version="2">
+  <Name>Audiobookshelf-Plus</Name>
+  <Repository>donkevlar/audiobookshelf:latest</Repository>
+  <Registry>https://hub.docker.com/r/donkevlar/audiobookshelf</Registry>
+  <Network>bridge</Network>
+  <MyIP/>
+  <Shell>sh</Shell>
+  <Privileged>false</Privileged>
+  <Support>https://forums.unraid.net/topic/169676-donkevlar-docker-templates/</Support>
+  <Project>https://github.com/donkevlar/audiobookshelf</Project>
+  <Overview>Audiobookshelf Plus is a drop-in fork of Audiobookshelf — a self-hosted audiobook and podcast server — enhanced with:&#xD;
+&#xD;
+- EPUB3 Read-Along (SMIL 3.0 Media Overlays) with separate EPUB3 folders, auto-matching, lite EPUB streaming, and per-user permissions&#xD;
+- Custom Branding &amp; 12 Color Themes with global defaults and optional per-user overrides&#xD;
+- Customizable Library Home Shelves (built-in, collections, and dynamic filter rules)&#xD;
+- Native Rich Discord Card &amp; JSON Webhook Notification Engine (no external bot or Apprise required)&#xD;
+- Optimized Audiobook Streaming (HTTP keep-alive, zero-DB Range hot path, faster HLS startup)&#xD;
+&#xD;
+100% compatible with existing Audiobookshelf libraries and both upstream and Audiobookshelf Plus mobile apps.</Overview>
+  <Category>MediaApp:Books MediaServer:Other</Category>
+  <Maintainer>
+    <WebPage>https://github.com/donkevlar</WebPage>
+  </Maintainer>
+  <Icon>https://raw.githubusercontent.com/donkevlar/audiobookshelf/master/client/static/Logo.png</Icon>
+  <WebUI>http://[IP]:[PORT:13378]/</WebUI>
+  <Beta>False</Beta>
+  <TemplateURL>https://raw.githubusercontent.com/donkevlar/Unraid-Docker-Templates/master/audiobookshelf-plus.xml</TemplateURL>
+  <Changes>
+### 2026-12-04
+- Initial Unraid template release for Audiobookshelf Plus (`donkevlar/audiobookshelf:latest`).
+- Includes EPUB3 Read-Along, Custom Branding &amp; Themes, Home Customizer, Native Rich Discord/Webhook Notifications, and Audiobook Streaming optimizations.
+  </Changes>
+  <ExtraParams/>
+  <PostArgs/>
+  <CPUset/>
+  <DonateText>Like this template? Please consider donating :)</DonateText>
+  <DonateLink>https://buymeacoffee.com/donkevlar</DonateLink>
+
+  <!-- WebUI Port -->
+  <Config Name="WebUI Port" Target="80" Default="13378" Mode="tcp" Description="Web UI and API port for Audiobookshelf Plus." Type="Port" Display="always" Required="true" Mask="false">13378</Config>
+
+  <!-- Library & Media Paths -->
+  <Config Name="Audiobooks" Target="/audiobooks" Default="/mnt/user/data/media/audiobooks" Mode="rw" Description="Path to your audiobooks library folder." Type="Path" Display="always" Required="true" Mask="false">/mnt/user/data/media/audiobooks</Config>
+  <Config Name="EPUB3 Read-Along Folder" Target="/epub3" Default="/mnt/user/data/media/epub3" Mode="rw" Description="Optional separate folder for EPUB3 Read-Along (SMIL Media Overlays) files." Type="Path" Display="always" Required="false" Mask="false"/>
+  <Config Name="Podcasts" Target="/podcasts" Default="/mnt/user/data/media/podcasts" Mode="rw" Description="Optional path to your podcasts library folder." Type="Path" Display="always" Required="false" Mask="false"/>
+
+  <!-- Persistent Appdata -->
+  <Config Name="Config" Target="/config" Default="/mnt/user/appdata/audiobookshelf-plus/config" Mode="rw" Description="Persistent configuration and SQLite database directory." Type="Path" Display="always" Required="true" Mask="false">/mnt/user/appdata/audiobookshelf-plus/config</Config>
+  <Config Name="Metadata" Target="/metadata" Default="/mnt/user/appdata/audiobookshelf-plus/metadata" Mode="rw" Description="Persistent metadata, covers, caches, streams, and branding assets directory." Type="Path" Display="always" Required="true" Mask="false">/mnt/user/appdata/audiobookshelf-plus/metadata</Config>
+
+  <!-- Environment Variables -->
+  <Config Name="Timezone" Target="TZ" Default="America/New_York" Mode="" Description="Container timezone (e.g. America/New_York, America/Toronto, Europe/London)." Type="Variable" Display="always" Required="false" Mask="false">America/New_York</Config>
+  <Config Name="PUID (AUDIOBOOKSHELF_UID)" Target="AUDIOBOOKSHELF_UID" Default="99" Mode="" Description="Optional user ID for file permissions (Unraid nobody = 99)." Type="Variable" Display="advanced" Required="false" Mask="false">99</Config>
+  <Config Name="PGID (AUDIOBOOKSHELF_GID)" Target="AUDIOBOOKSHELF_GID" Default="100" Mode="" Description="Optional group ID for file permissions (Unraid users = 100)." Type="Variable" Display="advanced" Required="false" Mask="false">100</Config>
+</Container>
