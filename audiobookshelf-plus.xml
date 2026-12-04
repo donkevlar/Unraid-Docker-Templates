@@ -23,7 +23,7 @@
     <WebPage>https://github.com/donkevlar</WebPage>
   </Maintainer>
   <Icon>https://raw.githubusercontent.com/donkevlar/audiobookshelf-plus/master/client/static/Logo.png</Icon>
-  <WebUI>http://[IP]:[PORT:13378]/</WebUI>
+  <WebUI>http://[IP]:[PORT:80]/</WebUI>
   <Beta>False</Beta>
   <TemplateURL>https://raw.githubusercontent.com/donkevlar/Unraid-Docker-Templates/master/audiobookshelf-plus.xml</TemplateURL>
   <Changes>

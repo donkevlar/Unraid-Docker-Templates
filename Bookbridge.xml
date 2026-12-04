@@ -13,7 +13,7 @@
     BookBridge (abs-kosync) - Bridge for ABS, KOSync, Grimmory, BookOrbit, Kavita, CWA, Storyteller, and other services. Configure via the Web UI.
   </Overview>
   <Category>MediaApp:Books</Category>
-  <WebUI>http://[IP]:[PORT:8080]/</WebUI>
+  <WebUI>http://[IP]:[PORT:5757]/</WebUI>
   <TemplateURL>https://raw.githubusercontent.com/cporcellijr/bookbridge/main/unraid/Bookbridge.xml</TemplateURL>
   <Icon>https://raw.githubusercontent.com/walkxh2o/Dashboard-Icons/main/png/bookbridge.png</Icon>
   <ExtraParams></ExtraParams>
